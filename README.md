@@ -16,8 +16,8 @@ Expected URL format:
 ## Pages
 
 - `index.html` — Ol' Crusty overview and links
-- `privacy.html` — Privacy Policy draft
-- `terms.html` — Terms of Service draft
+- `privacy.html` — Privacy Policy
+- `terms.html` — Terms of Service
 - `support.html` — Support contact
 - `delete-account.html` — Account deletion instructions
 
@@ -26,12 +26,6 @@ Expected URL format:
 The navigation and footer link to the GAP website:
 https://globaladoptionprotocol-bot.github.io/GAP-website/
 
-## Important legal status
+## Legal pages
 
-The Privacy Policy and Terms of Service are retained from the previous Ol' Crusty legal website and are still drafts. They contain placeholders and product/backend statements that must be verified before public launch. Do not submit them to Google Play as final legal documents until completed and checked against actual data practices, backend behavior, advertising configuration and applicable law.
-
-The existing Ol' Crusty support email is retained as `officialdaddyszn@gmail.com`. Confirm the inbox is active and monitored.
-
-## Deployment note
-
-This is a static website. It does not connect to Supabase and does not change the Android app or its backend.
+Updated 24 December 2026 to match the app and backend. Update them when data collection, ad providers or rewards change. They have not had legal review.
